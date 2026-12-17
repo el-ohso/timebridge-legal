@@ -15,7 +15,7 @@ Your setlists, songs, sections, MIDI settings, preferences and the band logo you
 ## Permissions
 
 - **Microphone.** Used only while LISTEN or FOLLOW is on, to measure the tempo of the music or hardware around your device. The audio is analysed on the device in real time. It is not recorded, saved or sent anywhere.
-- **Photos.** If you pick a band logo, Time Bridge receives only the image you select. It is copied into the app and stays on your device.
+- **Photos and Files.** If you pick a band logo, Time Bridge receives only the image you select, from your photo library or the Files app. It is copied into the app and stays on your device.
 - **MIDI.** Time Bridge sends and receives MIDI with the devices you connect (USB or Bluetooth). Those messages go only to those devices.
 
 ## Third parties
